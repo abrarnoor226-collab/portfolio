@@ -26,6 +26,7 @@ h1{
     font-family: "Edu NSW ACT Cursive", cursive;
     font-size: 75px;
     font-weight: 500;
+     color: #ffffff;
     position: absolute;
     margin: 0;
     top: 25%;
@@ -35,6 +36,7 @@ h1{
 #loc{
     font-family: "Edu NSW ACT Cursive", cursive;
     font-size: 25px;
+     color: #ffffff;
     font-weight: 500;
     position: absolute;
     margin: 0;
