@@ -1,0 +1,166 @@
+body{
+     background-color:#ABD2FA; 
+    background-image:url("../images/hero.jpg");
+    background-size: cover;
+}
+
+h1{
+   font-family: "Edu NSW ACT Cursive", cursive;
+    font-size: 80px;
+    font-weight: 900;
+    position: absolute;
+    margin: 0;
+    top: 10%;
+     left: 8%;
+    
+}
+#Hello{
+    font-family: "Edu NSW ACT Cursive", cursive;
+     font-size: 30px;
+     color: #ffffff;
+     position: absolute;
+     top: 15%;
+}
+
+#info{
+    font-family: "Edu NSW ACT Cursive", cursive;
+    font-size: 75px;
+    font-weight: 500;
+    position: absolute;
+    margin: 0;
+    top: 25%;
+     left: 8%;
+}
+
+#loc{
+    font-family: "Edu NSW ACT Cursive", cursive;
+    font-size: 25px;
+    font-weight: 500;
+    position: absolute;
+    margin: 0;
+    top: 45%;
+     left: 8%;
+}
+
+#clck{
+    font-family: "Edu NSW ACT Cursive", cursive;
+    background-color: #091540;
+    color: #7692FF;
+    font-size: 30px;
+    position: absolute;
+    top: 60%;
+    left: 8%;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+#About{
+     font-family: "Edu NSW ACT Cursive", cursive;
+     font-size: 28px;
+     color: #ABD2FA;
+     position: absolute;
+     top: 32%;
+     left: 20%;
+}
+
+#skill{
+    font-family: "Edu NSW ACT Cursive", cursive;
+     font-size: 35px;
+     color: #ABD2FA;
+     position: absolute;
+     top: 20%;
+     left: 20%;
+}
+#para{
+     font-family: "Edu NSW ACT Cursive", cursive;
+     font-size: 16px;
+     color: #ABD2FA;
+     position: absolute;
+     top: 20%;
+     right:10% ;
+     max-width: 800px;
+}
+
+#technology{
+    font-family: "Edu NSW ACT Cursive", cursive;
+     font-size: 30px;
+     color: #ABD2FA;
+     position: absolute;
+     top: 5%;
+     right:50% ;
+}
+
+#tech{
+     font-family: "Edu NSW ACT Cursive", cursive;
+     font-size: 16px;
+     color: #ABD2FA;
+     position: absolute;
+     top: 13%;
+     right:48% ;
+}
+
+#languages{
+    font-family: "Edu NSW ACT Cursive", cursive;
+     font-size: 30px;
+     color: #ABD2FA;
+     position: absolute;
+     top: 5%;
+     right:20% ;
+}
+
+#lan{
+     font-family: "Edu NSW ACT Cursive", cursive;
+     font-size: 16px;
+     color: #ABD2FA;
+     position: absolute;
+     top: 13%;
+     right:25% ;
+     text-decoration: none;
+}
+
+#page{
+    position: relative;
+    min-height: 85vh;
+}
+
+#clck, #email, #githubLink{
+    font-family: "Edu NSW ACT Cursive", cursive;
+    color: #7692FF;
+    text-decoration: none;
+}
+#email, #githubLink{
+    font-size: 20px;
+}
+
+@media (max-width: 767px){
+    #page h1, #page h2, #page h3, #page p, #page ul, #page #Clck{
+        position: static;
+        margin: 16px 8%;
+    }
+    #page #clck{ display: inline-block; }
+    #page h1{ font-size: 48px; }
+    #page #info{ font-size: 40px; }
+}
+
+.my-nav,
+.my-nav .drawer {
+    background-color: #091540;
+}
+
+.my-nav {
+    font-family: "Edu NSW ACT Cursive", cursive;
+}
+
+.my-nav .navbar-brand,
+.my-nav .nav-link,
+.my-nav .drawer-title,
+.my-nav .navbar-toggler,
+.my-nav .btn-close {
+    font-family: inherit;
+    color: #ABD2FA;
+}
+
+.my-nav .nav-link:hover,
+.my-nav .nav-link.active {
+    color: #7692FF;
+}
